@@ -213,7 +213,9 @@ a:hover {
 /* --- Header --- */
 .main-header {
     background-color: var(--header-bg);
-    padding: 20px 0;
+    height: 100px;
+    display: flex;
+    align-items: center;
     box-shadow: 0 2px 10px var(--shadow-color);
     position: sticky;
     top: 0;
@@ -226,6 +228,7 @@ a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 25px;
@@ -643,6 +646,11 @@ a:hover {
 
 /* --- Responsive Design --- */
 @media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        padding: 20px 0;
+    }
+
     .header-container {
         flex-direction: column;
         gap: 20px;
