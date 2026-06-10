@@ -309,7 +309,6 @@ a:hover {
     position: relative;
     overflow: hidden;
     padding: 120px 0;
-    background-image: url('https://source.unsplash.com/random/1920x1080/?underwater,ocean,light') !important; /* Dynamic BG for theme */
     background-size: cover;
     background-position: center;
     background-blend-mode: overlay; /* Blend background color with image */
